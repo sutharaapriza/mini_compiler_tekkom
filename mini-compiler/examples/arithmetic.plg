@@ -1,0 +1,26 @@
+buat a = 10
+buat b = 3
+
+buat hasilTambah = a + b
+buat hasilKurang = a - b
+buat hasilKali = a * b
+buat hasilBagi = a / b
+
+tulis "Penjumlahan:"
+tulis hasilTambah
+tulis "Pengurangan:"
+tulis hasilKurang
+tulis "Perkalian:"
+tulis hasilKali
+tulis "Pembagian:"
+tulis hasilBagi
+
+// Ekspresi kompleks
+buat kompleks = (a + b) * (a - b)
+tulis "Hasil kompleks:"
+tulis kompleks
+
+// Unary minus
+buat negatif = -5
+tulis "Negatif:"
+tulis negatif

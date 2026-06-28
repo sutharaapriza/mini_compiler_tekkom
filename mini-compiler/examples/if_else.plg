@@ -1,0 +1,22 @@
+buat umur = 18
+
+kalu umur >= 17 {
+    tulis "Dewaso"
+} laen {
+    tulis "Budak"
+}
+
+// Dengan kondisi boolean
+buat dewasa = bena
+
+kalu dewasa {
+    tulis "Dewasa"
+} laen {
+    tulis "Belum dewasa"
+}
+
+// If tanpa else
+buat nilai = 75
+kalu nilai >= 60 {
+    tulis "Lulus"
+}

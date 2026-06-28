@@ -1,0 +1,8 @@
+buat i = 1
+
+selamo i <= 5 {
+    tulis i
+    i = i + 1
+}
+
+tulis "Selesai ngiter"

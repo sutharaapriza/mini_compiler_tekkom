@@ -1,0 +1,87 @@
+tulis "=== PROGRAM DEMO BAHASA PALEMBANG ==="
+tulis "Ayo kito belajar coding!"
+tulis ""
+
+// ---- Deklarasi Variabel & Assignment ----
+buat nama = "Budi"
+buat umur = 20
+buat tinggi = 175
+
+tulis "Nama:"
+tulis nama
+tulis "Umur:"
+tulis umur
+
+// ---- Aritmatika ----
+buat tahunLahir = 2026 - umur
+tulis "Tahun lahir:"
+tulis tahunLahir
+
+buat tinggiMeter = tinggi / 100
+tulis "Tinggi (meter):"
+tulis tinggiMeter
+
+// ---- If-Else ----
+tulis ""
+tulis "=== Pengecekan Umur ==="
+
+kalu umur >= 17 {
+    tulis "Dewaso"
+} laen {
+    tulis "Budak"
+}
+
+kalu umur >= 60 {
+    tulis "Tuo"
+} laen {
+    kalu umur >= 17 {
+        tulis "Dewaso"
+    } laen {
+        tulis "Budak"
+    }
+}
+
+// ---- Boolean ----
+buat lulus = bena
+buat remedi = salah
+
+kalu lulus && remedi == salah {
+    tulis "Selamat, lulus dengan baik"
+} laen {
+    tulis "Perlu belajar lagi"
+}
+
+// ---- While Loop ----
+tulis ""
+tulis "=== Ngiter 1 sampe 5 ==="
+
+buat i = 1
+selamo i <= 5 {
+    tulis i
+    i = i + 1
+}
+
+// ---- Perbandingan ----
+tulis ""
+tulis "=== Perbandingan ==="
+
+buat x = 10
+buat y = 20
+
+kalu x > y {
+    tulis "x lebih besar dari y"
+} laen {
+    kalu x < y {
+        tulis "x lebih kecil dari y"
+    } laen {
+        tulis "x sama dengan y"
+    }
+}
+
+kalu x != y {
+    tulis "x tidak sama dengan y"
+}
+
+tulis ""
+tulis "=== SELESAI ==="
+tulis "Terimo kasih telah menggunakan Bahasa Palembang!"
